@@ -1,6 +1,7 @@
 // Two-sleeve paper-trading strategy for pump.fun bonding curves.
 // Dec 15 edition: same proven two-sleeve design as the Dec 14 sprint entry,
 // rebuilt fresh for this edition's kit (pumpfun-forward-6h, net_pnl).
+// Authored for the Dec 15 sprint.
 //
 // Sleeve A (absorption dip, primary): mature curves that have already pulled
 // back hard from a recent high while fresh money is stepping in. A crowd of

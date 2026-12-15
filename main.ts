@@ -1,4 +1,5 @@
 // Entrypoint for the Pump.fun 6H Paper Sprint (Dec 15) bot.
+// Dec 15 edition, authored for this sprint.
 //
 // Validates the strategy parameters up front (a bad parameter set should
 // fail loudly before the first batch, not mid-replay), then wires the

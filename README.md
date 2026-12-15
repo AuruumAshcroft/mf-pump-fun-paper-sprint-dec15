@@ -5,9 +5,9 @@
 [![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815/AuruumAshcroft/mf-pump-fun-paper-sprint-dec15/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815)
 
 A paper-trading bot for the make.fun **Pump.fun 6H Paper Sprint (Dec 15)**
-bounty. It trades simulated SOL only — the house replay scorer fills every
-order against recorded pump.fun bonding-curve data. No real money, no wallet,
-no network.
+bounty, authored for the Dec 15 edition. It trades simulated SOL only — the
+house replay scorer fills every order against recorded pump.fun
+bonding-curve data. No real money, no wallet, no network.
 
 ## Strategy
 
